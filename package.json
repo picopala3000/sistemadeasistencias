@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "@zxing/library": "^0.21.3",
+    "concurrently": "^8.2.0",
+    "eslint": "^8.45.0",
+    "eslint-plugin-react": "^7.32.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "html5-qrcode": "2.2.1",
+    "jsqr": "^1.4.0",
+    "mongoose": "^9.0.1",
+    "react-router-dom": "^7.10.1",
+    "react-webcam": "^7.2.0"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0"
+  }
+}
